@@ -12,7 +12,7 @@ I teach computing, build applications for academic workflows, and run the system
 
 ### 💻 Coding stats
 
-<img src="assets/images/left.png" alt="" height="140" /> ![Tien's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thanhdotien278&show_icons=true&hide_border=true) <img src="assets/images/right.png" alt="" height="140" />
+<img src="assets/images/left.gif" alt="" height="140" /> ![Tien's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thanhdotien278&show_icons=true&hide_border=true) <img src="assets/images/right.gif" alt="" height="140" />
 
 ### 🚀 See my apps & projects
 
