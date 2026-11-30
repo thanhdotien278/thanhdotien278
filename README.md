@@ -1,6 +1,6 @@
 ## WELCOME TO MY PROFILE 😊
 <div>
-  <img src="assets/images/nowayhome.gif" alt="Hi!" width="100" height="100" />
+  <img src="assets/images/ironman.gif" alt="Hi!" width="100" height="100" />
 </div>
 
 ### 👋 Hi there! I'm Dr. Do Tien Thanh (Tien Do)
@@ -12,7 +12,7 @@ I teach computing, build applications for academic workflows, and run the system
 
 ### 💻 Coding stats
 
-<img src="assets/images/ironman.gif" alt="" height="120" /> ![Tien's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thanhdotien278&show_icons=true&hide_border=true) <img src="assets/images/spiderman.gif" alt="" height="120" />
+<img src="assets/images/nowayhome.gif" alt="" height="120" /> ![Tien's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thanhdotien278&show_icons=true&hide_border=true) <img src="assets/images/spiderman.gif" alt="" height="120" />
 
 ### 🚀 See my apps & projects
 
