@@ -1,6 +1,6 @@
 ## WELCOME TO MY PROFILE 😊
 <div>
-  <img src="https://raw.githubusercontent.com/simonpham/simonpham/master/assets/images/hi_100.gif" alt="Hi!" width="100" height="100" />
+  <img src="assets/images/ironman.gif" alt="Hi!" width="100" height="100" />
 </div>
 
 ### 👋 Hi there! I'm Dr. Do Tien Thanh (Tien Do)
@@ -12,7 +12,7 @@ I teach computing, build applications for academic workflows, and run the system
 
 ### 💻 Coding stats
 
-![](https://raw.githubusercontent.com/simonpham/simonpham/master/assets/images/5kiur.gif) ![Tien's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thanhdotien278&show_icons=true&hide_border=true) ![](https://raw.githubusercontent.com/simonpham/simonpham/master/assets/images/6kiur.gif)
+<img src="assets/images/comics.gif" alt="" height="120" /> ![Tien's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thanhdotien278&show_icons=true&hide_border=true) <img src="assets/images/spiderman.gif" alt="" height="120" />
 
 ### 🚀 See my apps & projects
 
