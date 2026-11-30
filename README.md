@@ -1,6 +1,6 @@
 ## WELCOME TO MY PROFILE 😊
 <div>
-  <img src="assets/images/comics.gif" alt="Hi!" width="100" height="100" />
+  <img src="assets/images/nowayhome.gif" alt="Hi!" width="100" height="100" />
 </div>
 
 ### 👋 Hi there! I'm Dr. Do Tien Thanh (Tien Do)
