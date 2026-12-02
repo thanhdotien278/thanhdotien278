@@ -12,7 +12,7 @@ I teach computing, build applications for academic workflows, and run the system
 
 ### 💻 Coding stats
 
-<img src="assets/images/left.gif" alt="" height="140" /> ![Tien's GitHub Streak](https://streak-stats.demolab.com/?user=thanhdotien278&hide_border=true) 
+<img src="assets/images/left.gif" alt="" height="140" /> <img src="profile-summary-card-output/default/3-stats.svg" alt="Tien's GitHub Stats" height="140" /> 
 
 ### 🚀 See my apps & projects
 
