@@ -1,0 +1,30 @@
+name: Profile summary cards
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # mỗi ngày 01:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-summary-cards
+    steps:
+      - uses: actions/checkout@v4
+      # Ghim theo SHA (= tag v0.13.0) vì action chạy với quyền ghi vào repo này.
+      - uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Ho_Chi_Minh
+          THEME: default
+          AUTO_PUSH: true
